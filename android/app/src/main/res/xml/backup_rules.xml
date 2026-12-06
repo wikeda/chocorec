@@ -1,13 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample backup rules file; uncomment and customize as necessary.
-   See https://developer.android.com/guide/topics/data/autobackup
-   for details.
-   Note: This file is ignored for devices older than API 31
-   See https://developer.android.com/about/versions/12/backup-restore
--->
-<full-backup-content>
-    <!--
-   <include domain="sharedpref" path="."/>
-   <exclude domain="sharedpref" path="device.xml"/>
--->
-</full-backup-content>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48IS0tCiAgIEJhY2t1cCBydWxlczogUm9vbSDjg4fjg7zjgr/jg5njg7zjgrnvvIhjaG9jb3JlYy5kYu+8ieOCkuiHquWLleODkOODg+OCr+OCouODg+ODl+OBi+OCiemZpOWkluOBmeOCi+OAggogICDku5Xmp5jjgIznq6/mnKvlhoXkv53lrZjjga7jgb/jg7vjg5Djg4Pjgq/jgqLjg4Pjg5fjgarjgZfjgI3jgavlr77lv5zjgILlsIbmnaUgUHJvIOOBp+ODkOODg+OCr+OCouODg+ODl+WvvuW/nOOBmeOCi+mam+OBr+OBk+OBk+OCkuWkieabtOOBmeOCi+OAggogICBTZWUgaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vZ3VpZGUvdG9waWNzL2RhdGEvYXV0b2JhY2t1cAogICBmb3IgZGV0YWlscy4KICAgTm90ZTogVGhpcyBmaWxlIGlzIGlnbm9yZWQgZm9yIGRldmljZXMgb2xkZXIgdGhhbiBBUEkgMzEKICAgU2VlIGh0dHBzOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL2Fib3V0L3ZlcnNpb25zLzEyL2JhY2t1cC1yZXN0b3JlCi0tPgo8ZnVsbC1iYWNrdXAtY29udGVudD4KICAgIDxleGNsdWRlIGRvbWFpbj0iZGF0YWJhc2UiIHBhdGg9ImNob2NvcmVjLmRiIi8+CiAgICA8ZXhjbHVkZSBkb21haW49ImRhdGFiYXNlIiBwYXRoPSJjaG9jb3JlYy5kYi13YWwiLz4KICAgIDxleGNsdWRlIGRvbWFpbj0iZGF0YWJhc2UiIHBhdGg9ImNob2NvcmVjLmRiLXNobSIvPgo8L2Z1bGwtYmFja3VwLWNvbnRlbnQ+Cg==
