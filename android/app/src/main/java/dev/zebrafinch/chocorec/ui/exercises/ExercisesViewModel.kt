@@ -49,7 +49,7 @@ class ExercisesViewModel(
                     updatedAt = now
                 )
                 exerciseRepository.updateExercise(revived)
-                logExerciseAdded(revived = true, exercise = revived, includeName = false)
+                logExerciseAdded(revived = true, exercise = revived)
                 loadExercises()
                 return@launch
             }
@@ -66,7 +66,7 @@ class ExercisesViewModel(
                 updatedAt = now
             )
             exerciseRepository.addExercise(exercise)
-            logExerciseAdded(revived = false, exercise = exercise, includeName = true)
+            logExerciseAdded(revived = false, exercise = exercise)
             loadExercises()
         }
     }
@@ -116,16 +116,13 @@ class ExercisesViewModel(
         }
     }
 
-    private fun logExerciseAdded(revived: Boolean, exercise: Exercise, includeName: Boolean) {
+    private fun logExerciseAdded(revived: Boolean, exercise: Exercise) {
         val isDefault = exercise.id.startsWith("default-")
         val analyticsId = if (isDefault) exercise.id else "custom"
         val params = Bundle().apply {
             putBoolean("revived", revived)
             putBoolean("exercise_is_default", isDefault)
             putString("exercise_id", analyticsId)
-            if (includeName && !isDefault) {
-                putString("exercise_name", exercise.name)
-            }
         }
         analytics.logEvent("exercise_added", params)
     }
