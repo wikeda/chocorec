@@ -33,10 +33,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Unit tests
-        run: ./gradlew test
+        run: bash gradlew test
 
       - name: Assemble debug
-        run: ./gradlew assembleDebug
+        run: bash gradlew assembleDebug
 
       - name: Upload test reports
         if: always()
