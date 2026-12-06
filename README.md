@@ -1,4 +1,8 @@
-# TrainingRec
+# TrainingRec / ちょこRec
+
+トレーニングの回数を記録するアプリ。Web版「TrainingRec」と Android版「ちょこRec」の2つの実装がある。Android版については後述の「Android版（ちょこRec）」を参照。
+
+## Web版「TrainingRec」
 
 トレーニングの回数を記録するスマートフォン専用Webアプリケーション。
 
@@ -147,6 +151,40 @@ GitHub Pagesで動作確認済み。
 2. リポジトリの設定からGitHub Pagesを有効化
 3. `index.html`をルートに配置
 
+## Android版（ちょこRec）
+
+chocoZAPのマシン名が最初から入っていて、前回の値が自動で出る、手軽な筋トレ記録アプリ。Google Playで公開中（zebrafinch名義）。
+
+### 特徴
+
+- 💪 chocoZAPのマシン9種目を初期登録済み（カスタム種目の追加も可能）
+- 🔢 前回の回数・セット数・重さを自動で補完
+- 📊 週次・月次の積層グラフでトレーニング履歴を可視化
+- 📥 CSV形式で全記録をエクスポート可能（UTF-8 BOM付き）
+- ✏️ 過去の記録を編集可能
+- 💾 端末内保存のみ（Room）。オフライン動作、バックアップ・同期なし
+- 📈 Firebase Analyticsで利用状況を計測（種目名などの自由入力テキストは送信しない）
+
+### 記録のしかた
+
+- 各日のトレーニング負荷 = 回数 × セット数 × 重さ（重さ未入力は1として計算）
+- 種目ごとに積層して表示
+
+### 技術スタック
+
+- Kotlin / Jetpack Compose / Room
+- Android 10（API 29）以上
+- パッケージ名：`dev.zebrafinch.chocorec`
+
+### ビルドとテスト
+
+```
+cd android
+./gradlew assembleDebug   # デバッグビルド
+./gradlew test            # 単体テスト
+```
+
+GitHub ActionsのCIで、PRごとにビルドと単体テストが自動実行される。
 ## ライセンス
 
 MIT License
